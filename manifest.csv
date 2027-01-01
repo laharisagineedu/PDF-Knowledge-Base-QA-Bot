@@ -1,0 +1,5 @@
+filename,source_id,publication_date,audience,extraction_status
+library_hours.txt,TXT-001,2026-12-01,Library members,success
+exam_rules.txt,TXT-002,2026-12-01,Students,success
+leave_handbook.txt,TXT-003,2026-12-01,Library staff,success
+faq_contacts.txt,TXT-004,2026-12-01,Members students and staff,success

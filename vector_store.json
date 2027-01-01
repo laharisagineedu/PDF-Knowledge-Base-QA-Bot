@@ -1,0 +1,45 @@
+[
+  {
+    "id": "TXT-001-C1",
+    "source_id": "TXT-001",
+    "filename": "library_hours.txt",
+    "page": null,
+    "text": "Monday to Friday 9:00 AM to 6:00 PM Saturday 10:00 AM to 4:00 PM Sunday Closed",
+    "start_offset": 0,
+    "end_offset": 16,
+    "vector": {
+      "monday": 0.4,
+      "friday": 0.4,
+      "saturday": 0.4,
+      "sunday": 0.4
+    }
+  },
+  {
+    "id": "TXT-002-C1",
+    "source_id": "TXT-002",
+    "filename": "exam_rules.txt",
+    "page": null,
+    "text": "Students should arrive at least 20 minutes before the examination. A valid student identity card is required.",
+    "start_offset": 0,
+    "end_offset": 18,
+    "vector": {
+      "students": 0.5,
+      "examination": 0.5,
+      "identity": 0.5
+    }
+  },
+  {
+    "id": "TXT-003-C1",
+    "source_id": "TXT-003",
+    "filename": "leave_handbook.txt",
+    "page": null,
+    "text": "Staff should submit a leave request to the library manager at least three working days before planned leave. Approval must be received before planned leave is taken.",
+    "start_offset": 0,
+    "end_offset": 28,
+    "vector": {
+      "staff": 0.4,
+      "leave": 0.6,
+      "manager": 0.4
+    }
+  }
+]

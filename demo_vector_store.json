@@ -1,0 +1,44 @@
+[
+  {
+    "id": "PDF-005-P1-C1",
+    "source_id": "PDF-005",
+    "filename": "sample_handbook.pdf",
+    "page": 1,
+    "text": "The library opens at nine in the morning on weekdays. Members must show their library card to borrow materials.",
+    "start_offset": 0,
+    "end_offset": 20,
+    "vector": {
+      "library": 0.6,
+      "members": 0.4,
+      "weekdays": 0.3
+    }
+  },
+  {
+    "id": "PDF-005-P1-C2",
+    "source_id": "PDF-005",
+    "filename": "sample_handbook.pdf",
+    "page": 1,
+    "text": "Members may borrow up to five books for fourteen days. Return borrowed books by the due date.",
+    "start_offset": 10,
+    "end_offset": 28,
+    "vector": {
+      "members": 0.4,
+      "borrow": 0.6,
+      "books": 0.5
+    }
+  },
+  {
+    "id": "PDF-005-P2-C1",
+    "source_id": "PDF-005",
+    "filename": "sample_handbook.pdf",
+    "page": 2,
+    "text": "Students must bring a valid identity card to examinations. Mobile phones should be switched off.",
+    "start_offset": 0,
+    "end_offset": 15,
+    "vector": {
+      "students": 0.5,
+      "identity": 0.5,
+      "examinations": 0.5
+    }
+  }
+]
