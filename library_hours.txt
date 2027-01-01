@@ -1,0 +1,8 @@
+LIBRARY HOURS
+Source ID: LIB-001
+Publication date: 2026-08-01
+Audience: Students and staff
+
+The fictional Northstar College Library is open Monday to Friday from 8:00 AM to 8:00 PM.
+On Saturdays it is open from 9:00 AM to 1:00 PM. It is closed on Sundays and public holidays.
+Students must show their college identity card to borrow books. A student may borrow up to three books for fourteen days.
